@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Contact — Neo Hanna Sculpture</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body class="page">
+  <div class="page-transition-layer"></div>
+
+  <header class="site-header">
+    <a class="site-logo" href="index.html">Neo Hanna<br><span>Sculpture</span></a>
+
+    <button class="nav-toggle" aria-label="Toggle navigation">
+      <span></span><span></span>
+    </button>
+
+    <nav class="site-nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="work.html" class="nav-link">Work</a>
+      <a href="exhibitions.html" class="nav-link">Exhibitions</a>
+      <a href="commissions.html" class="nav-link">Commissions</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <main class="main">
+    <section class="section section-contact fade-in-up">
+      <div class="contact-layout">
+        <div class="contact-copy">
+          <h1>Contact</h1>
+          <p>
+            For exhibition enquiries, commissions, press or studio visits,
+            please use the form. A full CV is available on request.
+          </p>
+
+          <div class="contact-details">
+            <p><strong>Email</strong><br>info@neohannastudio.com</p>
+            <p><strong>Location</strong><br>Based in Scotland, working internationally.</p>
+          </div>
+
+          <p class="contact-note">
+            Please check your junk folder if you don’t see a reply within a few days.
+          </p>
+        </div>
+
+        <form class="contact-form" name="contact" method="post" data-netlify="true">
+          <input type="hidden" name="form-name" value="contact" />
+
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required />
+          </div>
+
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required />
+          </div>
+
+          <div class="form-row">
+            <label for="subject">Subject</label>
+            <input id="subject" name="subject" type="text" />
+          </div>
+
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+
+          <div class="form-row form-row-inline">
+            <label class="checkbox-label">
+              <input type="checkbox" name="newsletter" />
+              <span>Receive occasional updates on new work and exhibitions</span>
+            </label>
+          </div>
+
+          <button type="submit" class="btn-primary">Send message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Neo Hanna. All rights reserved.</p>
+  </footer>
+</body>
+</html>

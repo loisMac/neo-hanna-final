@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Work — Neo Hanna Sculpture</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body class="page">
+  <div class="page-transition-layer"></div>
+
+  <header class="site-header">
+    <a class="site-logo" href="index.html">Neo Hanna<br><span>Sculpture</span></a>
+
+    <button class="nav-toggle" aria-label="Toggle navigation">
+      <span></span><span></span>
+    </button>
+
+    <nav class="site-nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="work.html" class="nav-link">Work</a>
+      <a href="exhibitions.html" class="nav-link">Exhibitions</a>
+      <a href="commissions.html" class="nav-link">Commissions</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <main class="main">
+    <section class="section fade-in-up">
+      <div class="section-header">
+        <h1>Work</h1>
+        <p>
+          A selection of sculptures, installations and works on paper.
+          Click a piece for details.
+        </p>
+      </div>
+
+      <!-- Simple filter row (optional) -->
+      <div class="filter-row">
+        <button class="filter-btn filter-btn-active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="sculpture">Sculpture</button>
+        <button class="filter-btn" data-filter="installation">Installation</button>
+        <button class="filter-btn" data-filter="works-on-paper">Works on paper</button>
+      </div>
+
+      <!-- WORK GRID -->
+      <div class="work-grid">
+        <!-- Each card can pop open in a modal -->
+        <article class="work-item" data-category="sculpture" data-title="Folded Ground I" data-meta="2024 · cast concrete, pigment, steel." data-description="Part of an ongoing series exploring weight, tilt and the memory of soft materials in rigid forms.">
+          <div class="work-thumb"></div>
+          <div class="work-info">
+            <h2>Folded Ground I</h2>
+            <p>Sculpture · 2024</p>
+          </div>
+        </article>
+
+        <article class="work-item" data-category="installation" data-title="Soft Architecture" data-meta="2023 · textile, light, sound." data-description="An immersive installation that treats the gallery as a temporary shelter, using sound and light to blur edges between walls and bodies.">
+          <div class="work-thumb"></div>
+          <div class="work-info">
+            <h2>Soft Architecture</h2>
+            <p>Installation · 2023</p>
+          </div>
+        </article>
+
+        <article class="work-item" data-category="works-on-paper" data-title="Negative Space Study" data-meta="2023 · graphite and ink on paper." data-description="Drawing series mapping the shadows and gaps between objects, rather than the objects themselves.">
+          <div class="work-thumb"></div>
+          <div class="work-info">
+            <h2>Negative Space Study</h2>
+            <p>Work on paper · 2023</p>
+          </div>
+        </article>
+
+        <article class="work-item" data-category="sculpture" data-title="Holding Pattern" data-meta="2022 · ceramic, wire, pigment." data-description="A cluster of small ceramic forms that appear to lean and brace against one another, always on the edge of slipping.">
+          <div class="work-thumb"></div>
+          <div class="work-info">
+            <h2>Holding Pattern</h2>
+            <p>Sculpture · 2022</p>
+          </div>
+        </article>
+
+        <article class="work-item" data-category="installation" data-title="Threshold Study" data-meta="2022 · plaster, paint, found doorframe." data-description="An intervention at the gallery entrance, asking visitors to cross a slightly skewed threshold.">
+          <div class="work-thumb"></div>
+          <div class="work-info">
+            <h2>Threshold Study</h2>
+            <p>Installation · 2022</p>
+          </div>
+        </article>
+
+        <article class="work-item" data-category="works-on-paper" data-title="Tilt Drawings" data-meta="2021 · series of 12, ink on paper." data-description="A series of quick, gestural drawings made in response to the weight of objects on the studio floor.">
+          <div class="work-thumb"></div>
+          <div class="work-info">
+            <h2>Tilt Drawings</h2>
+            <p>Works on paper · 2021</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- WORK MODAL -->
+  <div class="modal" id="workModal" aria-hidden="true">
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-dialog">
+      <button class="modal-close" aria-label="Close" data-modal-close>&times;</button>
+      <div class="modal-image"></div>
+      <div class="modal-content">
+        <h2 class="modal-title"></h2>
+        <p class="modal-meta"></p>
+        <p class="modal-description"></p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Neo Hanna. All rights reserved.</p>
+  </footer>
+</body>
+</html>
